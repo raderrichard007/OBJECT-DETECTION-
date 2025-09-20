@@ -1,0 +1,45 @@
+# train : dataprepration/data_images/train
+# val: dataprepration/data_images/test
+train: /content/drive/MyDrive/yolo_training/yolov5/datapreparation/data_images/train/images
+val:   /content/drive/MyDrive/yolo_training/yolov5/datapreparation/data_images/val/images
+nc: 37
+names: words = ['Insulator',
+                'Cross Arm',
+                'Foundation Leg',
+                'V Chain',
+                'Double Tension Insulators',
+                'CC Rings',
+                'Arching Horns',
+                'Arching Guards',
+                'Foundation & Pole Leg',
+                'Bird Guard',
+                'Vibration Damper',
+                'Earth Wire',
+                'Jumper',
+                'Gw Jumper',
+                'Danger Sign',
+                'Name Board',
+                'Damage On Insulator',
+                'Damage On Vibration Damper',
+                'Deformation On Insulator',
+                'Corrosion On Insulator',
+                'Hotspot Finding On Insulator',
+                'Hotspot Finding On Jumper',
+                'Insulator Was Burnt',
+                'Insulator Was Broken',
+                'Arching Horn Miss Alignment',
+                'Corrosion On Arching Horn',
+                'Corrosion On Arching Guard',
+                'Corrosion On Tower Body Or Pole',
+                'Corrosion On Cross Arm',
+                'Pole Joints Corrosion',
+                'Damage On Foundation Leg Or Pole Leg',
+                'Corrosion On Vibration Damper',
+                'Vegetation Growth On Foundation Leg Or Pole Leg',
+                'Bird Nest On Tower Body',
+                'Foreign Object Finding On Tower Body Parts',
+                'Vegetation growth on Tower body',
+                'Damage on Foundation leg & pole leg',
+                'Foreign Object Finding On Vibration Damper'
+            ]
+
